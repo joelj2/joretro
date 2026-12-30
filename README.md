@@ -33,3 +33,4 @@ Real-time Android camera app built with **CameraX**, **OpenGL ES 3.0 (GLSL)**, a
 ## Building
 
 Open the project root in **Android Studio** (Ladybug or newer, JDK 17, Android SDK 35) and run on a physical Android device (API 26+) to test live CameraX + OpenGL ES 3.0 shader recording.
+# joretro
